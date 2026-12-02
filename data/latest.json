@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-02T12:28:10.097412+00:00",
-  "generated_at_taipei": "2026-12-02 20:28:10",
+  "generated_at_utc": "2026-12-02T13:33:26.356842+00:00",
+  "generated_at_taipei": "2026-12-02 21:33:26",
   "last_trading_date": "2026-12-02",
   "datasets": {
     "price": {
@@ -30,9 +30,9 @@
     }
   },
   "universe": {
-    "count": 2154,
+    "count": 2131,
     "daily_files": 2077,
-    "current": 181,
+    "current": 380,
     "earliest": "2010-02-22"
   },
   "strategy_layer": {
