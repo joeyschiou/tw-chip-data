@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-07T06:48:21.134865+00:00",
-  "generated_at_taipei": "2026-12-07 14:48:21",
-  "last_trading_date": "2026-12-04",
+  "generated_at_utc": "2026-12-08T03:33:31.554160+00:00",
+  "generated_at_taipei": "2026-12-08 11:33:31",
+  "last_trading_date": "2026-12-07",
   "datasets": {
     "price": {
-      "through": "2026-12-04",
+      "through": "2026-12-07",
       "status": "ok",
       "earliest": "2010-02-22",
       "coverage": 2077,
@@ -15,7 +15,7 @@
       "status": "lagging"
     },
     "margin": {
-      "through": "2026-12-04",
+      "through": "2026-12-07",
       "status": "ok"
     }
   },
@@ -30,15 +30,15 @@
     }
   },
   "universe": {
-    "count": 2131,
+    "count": 2154,
     "daily_files": 2077,
-    "current": 1968,
+    "current": 180,
     "earliest": "2010-02-22"
   },
   "strategy_layer": {
     "futures_institutional": {
       "cadence": "daily",
-      "through": "2026-12-04",
+      "through": "2026-12-07",
       "note": "期貨三大法人 TX/MTX 2018+"
     },
     "delisting": {
