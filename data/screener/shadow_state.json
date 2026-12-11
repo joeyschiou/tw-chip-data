@@ -1,21 +1,6 @@
 {
   "positions": [
     {
-      "id": "2880",
-      "name": "華南金",
-      "entry_date": "2026-10-14",
-      "entry_price": 49.6,
-      "exit_due": null,
-      "signal_date": "2026-10-13",
-      "shares": 2000,
-      "lots": 2,
-      "affordable": true,
-      "est_part": null,
-      "model_slip_bps": null,
-      "envelope_hi_bps": null,
-      "ops_ok": null
-    },
-    {
       "id": "2727",
       "name": "王品",
       "entry_date": "2026-10-14",
@@ -92,7 +77,7 @@
     }
   ],
   "pending": [],
-  "last_run_date": "2026-12-09",
+  "last_run_date": "2026-12-11",
   "signals_seen": 75,
-  "days_run": 54
+  "days_run": 55
 }
