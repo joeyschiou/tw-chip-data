@@ -1,21 +1,6 @@
 {
   "positions": [
     {
-      "id": "2727",
-      "name": "王品",
-      "entry_date": "2026-10-14",
-      "entry_price": 243.0,
-      "exit_due": null,
-      "signal_date": "2026-10-13",
-      "shares": 0,
-      "lots": 0,
-      "affordable": false,
-      "est_part": null,
-      "model_slip_bps": null,
-      "envelope_hi_bps": null,
-      "ops_ok": null
-    },
-    {
       "id": "1409",
       "name": "新纖",
       "entry_date": "2026-10-15",
@@ -25,21 +10,6 @@
       "shares": 3000,
       "lots": 3,
       "affordable": true,
-      "est_part": null,
-      "model_slip_bps": null,
-      "envelope_hi_bps": null,
-      "ops_ok": null
-    },
-    {
-      "id": "6214",
-      "name": "精誠",
-      "entry_date": "2026-10-15",
-      "entry_price": 196.5,
-      "exit_due": null,
-      "signal_date": "2026-10-14",
-      "shares": 0,
-      "lots": 0,
-      "affordable": false,
       "est_part": null,
       "model_slip_bps": null,
       "envelope_hi_bps": null,
@@ -77,7 +47,7 @@
     }
   ],
   "pending": [],
-  "last_run_date": "2026-12-11",
+  "last_run_date": "2026-12-15",
   "signals_seen": 75,
-  "days_run": 55
+  "days_run": 56
 }
