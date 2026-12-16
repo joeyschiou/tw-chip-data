@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-16T07:05:32.497134+00:00",
-  "generated_at_taipei": "2026-12-16 15:05:32",
-  "last_trading_date": "2026-12-15",
+  "generated_at_utc": "2026-12-16T08:09:31.393802+00:00",
+  "generated_at_taipei": "2026-12-16 16:09:31",
+  "last_trading_date": "2026-12-16",
   "datasets": {
     "price": {
       "through": "2026-12-15",
-      "status": "ok",
+      "status": "lagging",
       "earliest": "2010-02-22",
       "coverage": 2077,
       "scope": "universe"
@@ -16,7 +16,7 @@
     },
     "margin": {
       "through": "2026-12-15",
-      "status": "ok"
+      "status": "lagging"
     }
   },
   "reference": {
@@ -30,9 +30,9 @@
     }
   },
   "universe": {
-    "count": 2154,
+    "count": 2131,
     "daily_files": 2077,
-    "current": 1967,
+    "current": 231,
     "earliest": "2010-02-22"
   },
   "strategy_layer": {
