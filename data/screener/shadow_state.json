@@ -1,21 +1,6 @@
 {
   "positions": [
     {
-      "id": "1409",
-      "name": "新纖",
-      "entry_date": "2026-10-15",
-      "entry_price": 26.5,
-      "exit_due": null,
-      "signal_date": "2026-10-14",
-      "shares": 3000,
-      "lots": 3,
-      "affordable": true,
-      "est_part": null,
-      "model_slip_bps": null,
-      "envelope_hi_bps": null,
-      "ops_ok": null
-    },
-    {
       "id": "2027",
       "name": "大成鋼",
       "entry_date": "2026-10-20",
@@ -47,7 +32,7 @@
     }
   ],
   "pending": [],
-  "last_run_date": "2026-12-15",
-  "signals_seen": 75,
-  "days_run": 56
+  "last_run_date": "2026-12-16",
+  "signals_seen": 76,
+  "days_run": 57
 }
