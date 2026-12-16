@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-16T08:09:31.393802+00:00",
-  "generated_at_taipei": "2026-12-16 16:09:31",
+  "generated_at_utc": "2026-12-16T09:15:10.222517+00:00",
+  "generated_at_taipei": "2026-12-16 17:15:10",
   "last_trading_date": "2026-12-16",
   "datasets": {
     "price": {
-      "through": "2026-12-15",
-      "status": "lagging",
+      "through": "2026-12-16",
+      "status": "ok",
       "earliest": "2010-02-22",
       "coverage": 2077,
       "scope": "universe"
@@ -32,7 +32,7 @@
   "universe": {
     "count": 2131,
     "daily_files": 2077,
-    "current": 231,
+    "current": 425,
     "earliest": "2010-02-22"
   },
   "strategy_layer": {
