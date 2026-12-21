@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-21T04:30:13.550638+00:00",
-  "generated_at_taipei": "2026-12-21 12:30:13",
-  "last_trading_date": "2026-12-18",
+  "generated_at_utc": "2026-12-21T22:06:21.926944+00:00",
+  "generated_at_taipei": "2026-12-22 06:06:21",
+  "last_trading_date": "2026-12-21",
   "datasets": {
     "price": {
-      "through": "2026-12-18",
+      "through": "2026-12-21",
       "status": "ok",
       "earliest": "2010-02-22",
       "coverage": 2077,
@@ -15,7 +15,7 @@
       "status": "lagging"
     },
     "margin": {
-      "through": "2026-12-18",
+      "through": "2026-12-21",
       "status": "ok"
     }
   },
@@ -30,20 +30,20 @@
     }
   },
   "universe": {
-    "count": 2131,
+    "count": 2161,
     "daily_files": 2077,
-    "current": 1967,
+    "current": 187,
     "earliest": "2010-02-22"
   },
   "strategy_layer": {
     "futures_institutional": {
       "cadence": "daily",
-      "through": "2026-12-18",
+      "through": "2026-12-21",
       "note": "期貨三大法人 TX/MTX 2018+"
     },
     "delisting": {
       "cadence": "daily",
-      "through": "2026-11-18",
+      "through": "2026-12-21",
       "note": "下市櫃 2001+;實測 TaiwanStockPrice 仍可抓下市股歷史→倖存者偏誤可修"
     }
   },
