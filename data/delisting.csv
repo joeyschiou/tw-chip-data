@@ -3,6 +3,7 @@
 2019-12-13,0058,富邦發達,twse,,,estimated
 2019-12-23,0059,富邦金融,twse,,,estimated
 2016-02-26,0060,新台灣,twse,,,estimated
+2013-05-20,006202,寶富盈,tpex,,,estimated
 2019-12-30,00649,FH香港,twse,,,estimated
 2020-02-04,00658L,國泰日本正2,twse,,,estimated
 2020-02-04,00659R,國泰日本反1,twse,,,estimated
@@ -28,6 +29,7 @@
 2023-05-29,00765B,群益中國政金債,tpex,,,estimated
 2020-11-23,00766L,台新MSCI中國正2,twse,,,estimated
 2020-05-05,00767,FH美國金融股,twse,,,estimated
+2020-05-26,00769B,FH中國信用債,tpex,,,estimated
 2023-02-15,00774B,新光中國政金綠債,twse,,,estimated
 2022-11-28,00774C,新光中政金綠債+R,,,,
 2023-02-15,00774C,新光中政金綠債+R,twse,,,estimated
@@ -37,6 +39,7 @@
 2026-09-17,00793B,群益AAA-A醫療債,tpex,,,estimated
 2025-08-22,00794B,群益7+中國政金債,tpex,,,estimated
 2022-08-24,00796B,中信中國債7-10,tpex,,,estimated
+2020-04-30,00797B,中信中國美元IG債,tpex,,,estimated
 2020-07-14,00798B,國泰中企A級債7+,tpex,,,estimated
 2015-12-09,0080,恒中國,twse,,,estimated
 2015-12-09,0081,恒香港,twse,,,estimated
@@ -95,6 +98,7 @@
 2001-07-02,1509,元富鋁業,twse,,,official
 2003-09-30,1510,台安電機,twse,,,official
 2008-01-01,1520,復盛,twse,,,official
+2026-09-30,1522A,堤維西甲特,twse,,,estimated
 2010-09-01,1523,臺灣開億,twse,,,official
 2004-12-16,1534,新企,twse,,,official
 2019-07-31,1566,捷邦國際科技股份有限公司,tpex,被合併或參與股份轉換而終止上櫃之公司,,official
@@ -128,7 +132,7 @@
 2004-08-30,2319,大眾電腦,twse,,,official
 2002-11-04,2322,致福,twse,,,official
 2018-04-30,2325,矽品,twse,,,official
-2006-06-26,2326,亞瑟科技,twse,,1993-08-27,official
+2006-06-26,2326,亞瑟科技,twse,,,official
 2007-06-20,2333,碧悠電子,twse,,,official
 2001-01-20,2334,國豐企業,twse,,,official
 2006-07-12,2335,清三電子,twse,,,official
@@ -217,6 +221,7 @@
 2002-12-23,2830,台北銀行,twse,,,official
 2007-06-20,2831,中華商銀,twse,,,official
 2015-10-15,2833,台灣人壽,twse,,,official
+2015-10-01,2833A,台壽甲,twse,,,estimated
 2002-04-22,2835,匯通銀行,twse,,,official
 2014-09-15,2837,萬泰銀行,twse,,,official
 2002-05-09,2839,華信銀行,twse,,,official
@@ -231,7 +236,13 @@
 2011-10-03,2854,寶來證,twse,,,official
 2018-10-01,2856,元富證券,twse,,,official
 2026-09-01,2867,三商壽,twse,,,official
+2007-09-27,2883A,開發特,twse,,,estimated
+2012-09-19,2887C,新丙特,twse,,,estimated
 2025-07-24,2888,新光金,twse,,,official
+2025-07-11,2888A,新光金甲特,twse,,,estimated
+2025-07-11,2888B,新光金乙特,twse,,,estimated
+2016-01-18,2891A,中信特,twse,,,estimated
+2024-10-08,2897A,王道銀甲特,twse,,,estimated
 2005-06-13,2902,中信,twse,,,official
 2001-02-20,2914,台灣工礦,twse,,,official
 2009-12-31,2921,特力和樂股份有限公司,tpex,被合併或參與股份轉換而終止上櫃之公司,,official
@@ -242,6 +253,7 @@
 2010-03-18,3009,奇美,twse,,,official
 2006-10-01,3012,廣輝,twse,,,official
 2008-01-10,3020,奇普仕,twse,,,official
+2026-02-11,3036A,文曄甲特,twse,,,estimated
 2005-11-13,3039,宏傳,twse,,,official
 2007-10-20,3053,鼎營,twse,,,official
 2014-12-30,3061,璨圓,twse,,,official
@@ -295,10 +307,12 @@
 2023-12-15,3682,亞太電,twse,,,official
 2014-02-01,3697,F-晨星,twse,,,official
 2021-01-06,3698,隆達,twse,,,official
+2024-12-18,3702A,大聯大甲特,twse,,,estimated
 2001-09-17,4101,五鼎生物技術,tpex,轉上市而終止上櫃之公司,2001-09-17,official
 2018-11-13,4103,百略醫學科技股份有限公司,tpex,被合併或參與股份轉換而終止上櫃之公司,,official
 2004-09-24,4110,博登,tpex,被合併或參與股份轉換而終止上櫃之公司,,official
 2002-08-26,4112,杏輝藥品工業,tpex,轉上市而終止上櫃之公司,2002-08-26,official
+2023-08-07,4129A,聯合甲特,tpex,,,estimated
 2026-07-28,4130,健亞,tpex,被合併或參與股份轉換而終止上櫃之公司,,official
 2022-05-03,4141,龍燈-KY,twse,,,official
 2020-10-30,4144,康聯-KY,twse,,,official
@@ -694,6 +708,7 @@
 2020-01-20,8913,全銓租賃股份有限公司,tpex,被合併或參與股份轉換而終止上櫃之公司,,official
 2000-03-21,8914,欣高石油氣,tpex,轉上市而終止上櫃之公司,2000-03-21,official
 2000-09-11,8915,慶豐富,tpex,轉上市而終止上櫃之公司,2000-09-11,official
+2023-07-18,8916A,光隆甲特,tpex,,,estimated
 2000-09-11,8918,成霖,tpex,轉上市而終止上櫃之公司,2000-09-11,official
 2001-09-17,8920,信義房屋仲介,tpex,轉上市而終止上櫃之公司,2001-09-17,official
 2001-09-17,8922,裕融企業,tpex,轉上市而終止上櫃之公司,2001-09-17,official
